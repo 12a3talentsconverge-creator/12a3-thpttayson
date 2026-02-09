@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang cá nhân Thu Hà</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fde6ee; /* hồng pastel */
+}
+
+/* MENU GÓC PHẢI */
+.menu {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    background: rgba(255,255,255,0.9);
+    padding: 10px 18px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+.menu a {
+    display: inline-block;
+    margin: 0 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    color: #d45a7a;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* KHUNG CHÍNH */
+.container {
+    max-width: 900px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+    color: #c94a6a;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #777;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 22px 0 10px;
+    border: 4px solid #f6b6c8;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* SECTION */
+.section {
+    background: #fff5f8;
+    padding: 28px;
+    border-radius: 18px;
+    margin-top: 35px;
+}
+
+.section h3 {
+    margin-top: 0;
+    color: #c94a6a;
+}
+
+/* ===== SỞ THÍCH ===== */
+.hobby-box {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.hobby-main {
+    width: 230px;
+    height: 300px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.hobby-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hobby-content {
+    flex: 1;
+}
+
+.hobby-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b03a5b;
+    margin-bottom: 10px;
+}
+
+.hobby-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* ẢNH NHỎ */
+.hobby-thumbs {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.hobby-thumb {
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.hobby-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hobby-thumb:hover {
+    transform: translateY(-5px);
+}
+
+.hobby-thumb.active {
+    border-color: #f191ab;
+}
+
+/* LINK */
+.section a {
+    color: #d45a7a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.section a:hover {
+    text-decoration: underline;
+}
+
+.thanks {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 15px;
+    color: #666;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <a href="#info">Thông tin</a>
+    <a href="#hobby">Sở thích</a>
+    <a href="#strength">Ưu điểm</a>
+    <a href="#contact">Liên hệ</a>
+</div>
+
+<div class="container">
+
+<!-- HEADER -->
+<div class="header">
+    <h1>Xin chào !! Mình tên là Tahu</h1>
+    <div class="subtitle">Chào mừng cậu đã đến với trang cá nhân của mình</div>
+    <img src="avatar.jpg" class="avatar">
+    <div class="name">Nguyễn Thị Thu Hà</div>
+</div>
+
+<!-- THÔNG TIN -->
+<div id="info" class="section">
+    <h3>📌 Thông tin cá nhân</h3>
+    <p>
+        <strong>Họ và tên:</strong> Nguyễn Thị Thu Hà<br>
+        <strong>Lớp:</strong> 12A3 – Trường THPT Tây Sơn<br>
+        <strong>Nơi ở:</strong> Trường Định 2, Bình An, Gia Lai
+    </p>
+</div>
+
+<!-- SỞ THÍCH -->
+<div id="hobby" class="section">
+    <h3>🎨 Sở thích</h3>
+
+    <!-- NẤU ĂN -->
+    <div class="hobby-box">
+        <div class="hobby-main"><img src="food1.jpg"></div>
+        <div class="hobby-content">
+            <div class="hobby-title">🍳 Nấu ăn</div>
+            <div class="hobby-text">
+                Mình thích nấu ăn vì cảm giác tự tay chuẩn bị một bữa ăn rất ấm áp và gần gũi. Khi vào bếp, mình được thử nghiệm nhiều công thức mới, nêm nếm theo cảm nhận của riêng mình chứ không gò bó theo khuôn mẫu. Nấu ăn giúp mình thư giãn sau những lúc mệt mỏi và cũng là cách để mình thể hiện sự quan tâm với người khác. Đôi khi chỉ là những món đơn giản thôi nhưng làm bằng cả sự chân thành. Chỉ cần nhìn mọi người ăn ngon miệng, trò chuyện vui vẻ là mình đã thấy rất hạnh phúc và có thêm động lực rồi.
+            </div>
+            <div class="hobby-thumbs">
+                <div class="hobby-thumb active" data-img="food2.jpg"><img src="food2.jpg"></div>
+                <div class="hobby-thumb" data-img="food3.jpg"><img src="food3.jpg"></div>
+                <div class="hobby-thumb" data-img="food4.jpg"><img src="food4.jpg"></div>
+                <div class="hobby-thumb active" data-img="food5.jpg"><img src="food5.jpg"></div>
+                <div class="hobby-thumb" data-img="food6.jpg"><img src="food6.jpg"></div>
+                <div class="hobby-thumb" data-img="food7.jpg"><img src="food7.jpg"></div>                
+                <div class="hobby-thumb" data-img="food8.jpg"><img src="food8.jpg"></div>
+         </div>
+        </div>
+    </div>
+
+    <!-- VẼ -->
+    <div class="hobby-box">
+        <div class="hobby-main"><img src="v1.jpg"></div>
+        <div class="hobby-content">
+            <div class="hobby-title">🎨 Vẽ</div>
+            <div class="hobby-text">
+                Vẽ đối với mình giống như một cách để nói ra những điều khó diễn tả bằng lời. Mỗi khi cầm bút lên, mình có thể thả cảm xúc vào từng nét vẽ và màu sắc. Dù không cần phải quá hoàn hảo hay đúng kỹ thuật, nhưng quá trình vẽ luôn khiến mình thấy bình yên và tập trung hơn. Đó là khoảng thời gian mình được tạm quên đi những áp lực xung quanh. Mỗi bức vẽ giống như một mảnh cảm xúc được lưu lại, rất riêng và rất thật với mình. Mình đã từng học vẽ 3 năm để thoả mãn đam mê của mình.
+            </div>
+            <div class="hobby-thumbs">
+                <div class="hobby-thumb active" data-img="v2.jpg"><img src="v2.jpg"></div>
+                <div class="hobby-thumb" data-img="v3.jpg"><img src="v3.jpg"></div>
+                <div class="hobby-thumb" data-img="v4.jpg"><img src="v4.jpg"></div>
+    <div class="hobby-thumb" data-img="v5.jpg"><img src="v5.jpg"></div>
+                <div class="hobby-thumb" data-img="v6.jpg"><img src="v6.jpg"></div>
+                <div class="hobby-thumb" data-img="v7.jpg"><img src="v7.jpg"></div>                <div class="hobby-thumb" data-img="v8.jpg"><img src="v8.jpg"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NGHE NHẠC -->
+    <div class="hobby-box">
+        <div class="hobby-main"><img src="no1.jpg"></div>
+        <div class="hobby-content">
+            <div class="hobby-title">🎧 Nghe nhạc</div>
+            <div class="hobby-text">
+             Đây là ca sĩ mình yêu thích, anh ấy là Noo Phước Thịnh, chính anh là người mình đưa mình đến với âm nhạc. Mình nghe nhạc của anh gần như mỗi ngày, nhất là khi cần thư giãn hoặc tìm cảm hứng.<br>
+Âm nhạc giúp mình kết nối với cảm xúc, có lúc vui vẻ, có lúc trầm lắng hơn. Mỗi bài hát thường gắn với một tâm trạng hay một kỷ niệm nào đó nên nghe rất dễ đồng cảm. Có những lúc chỉ cần bật nhạc lên là mình thấy nhẹ lòng hơn hẳn. Với mình, âm nhạc giống như một người bạn luôn lắng nghe và ở bên đúng lúc.
+            </div>
+            <div class="hobby-thumbs">
+                <div class="hobby-thumb active" data-img="no2.jpg"><img src="no2.jpg"></div>
+                <div class="hobby-thumb" data-img="no3.jpg"><img src="no3.jpg"></div>
+                <div class="hobby-thumb" data-img="no4.jpg"><img src="no4.jpg"></div>
+                <div class="hobby-thumb" data-img="no5.jpg"><img src="no5.jpg"></div>
+                <div class="hobby-thumb" data-img="no6.jpg"><img src="no6.jpg"></div>
+                <div class="hobby-thumb" data-img="no7.jpg"><img src="no7.jpg"></div>                
+                <div class="hobby-thumb" data-img="no8.jpg"><img src="no8.jpg"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ƯU ĐIỂM -->
+<div id="strength" class="section">
+    <h3>⭐ Ưu điểm</h3>
+    <ul>
+        <li><strong>Chăm chỉ:</strong> Mình là người khá chăm chỉ, khi bắt đầu làm một việc gì đó thì sẽ cố gắng làm đến nơi đến chốn. Dù gặp việc khó hay mệt một chút thì mình vẫn ráng hoàn thành, vì mình muốn kết quả cuối cùng phải ổn và không làm ảnh hưởng đến người khác.</li>
+        <li><strong>Hòa đồng:</strong> Mình dễ gần và khá thoải mái khi nói chuyện với mọi người. Mình thích làm việc trong môi trường vui vẻ, hòa thuận, nên thường chủ động bắt chuyện, lắng nghe và giúp đỡ khi ai đó cần, để mọi người làm việc cùng nhau dễ dàng hơn.</li>
+        <li><strong>Có trách nhiệm:</strong> Mình luôn cố gắng có trách nhiệm với những gì mình nhận làm. Khi đã được giao việc thì mình sẽ chú ý hoàn thành đúng thời gian, nếu có vấn đề gì thì sẽ trao đổi sớm để cùng giải quyết, chứ không để ảnh hưởng đến công việc chung.</li>
+    </ul>
+</div>
+
+<!-- LIÊN HỆ -->
+<div id="contact" class="section">
+    <h3>📬 Phương thức liên lạc</h3>
+    <p>
+        Email: <a href="mailto:Nguyentthu294@gmail.com">Nguyentthu294@gmail.com</a><br>
+        Facebook: <a href="https://www.facebook.com/share/1Dg64mBmHX/?mibextid=wwXIfr">@ngtahu109</a><br>
+        Instagram: <a href="https://www.instagram.com/ng.tahu?igsh=M3E5cnE0aHIzM3Zx&utm_source=qr">ng.tahu</a>
+    </p>
+</div>
+
+<div class="thanks">
+    Cảm ơn cậu đã ghé thăm trang cá nhân của mình 💕
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll(".hobby-box").forEach(box => {
+    const mainImg = box.querySelector(".hobby-main img");
+    const defaultImg = mainImg.src; // lưu ảnh ban đầu
+    const thumbs = box.querySelectorAll(".hobby-thumb");
+
+    thumbs.forEach(thumb => {
+        thumb.addEventListener("mouseenter", () => {
+            mainImg.src = thumb.dataset.img;
+            thumbs.forEach(t => t.classList.remove("active"));
+            thumb.classList.add("active");
+        });
+    });
+
+    // khi rời chuột khỏi cả khung -> quay lại ảnh ban đầu
+    box.addEventListener("mouseleave", () => {
+        mainImg.src = defaultImg;
+        thumbs.forEach(t => t.classList.remove("active"));
+        thumbs[0].classList.add("active");
+    });
+});
+</script>
+
+</body>
+</html>

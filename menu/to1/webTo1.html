@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tổ 1</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, Tahoma, sans-serif;
+  background:linear-gradient(135deg,#d4fcf0,#fceabb);
+  color:#033;
+}
+
+.container{
+  max-width:1400px;
+  margin:auto;
+  padding:60px 25px;
+  text-align:center;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+h1{
+  font-size:100px;
+  margin-bottom:18px;
+  color:#065f46;
+}
+
+.tagline{
+  font-size:60px;
+  margin-bottom:50px;
+  font-style:italic;
+}
+
+/* ===== GIỚI THIỆU ===== */
+.intro{
+  max-width:1000px;
+  margin:0 auto 80px;
+  font-size:45px;
+  line-height:1.8;
+}
+
+/* ===== GRID THÀNH VIÊN ===== */
+.members{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px, 1fr));
+  gap:250px;                 /* khoảng cách giữa các card */
+  justify-items:center;     /* căn giữa card trong ô */
+  margin-top:40px;
+}
+
+/* ===== CARD ===== */
+.card{
+  text-decoration:none;
+  color:inherit;
+  background:rgba(255,255,255,0.9);
+  border-radius:28px;
+  padding:45px 30px;
+  box-shadow:0 25px 50px rgba(0,0,0,0.12);
+  transition:.35s;
+  min-height:280px; 
+  width:500px;
+}
+
+.card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 35px 60px rgba(0,0,0,0.18);
+}
+
+/* AVATAR */
+.card img{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid white;
+  margin-bottom:10px;
+}
+
+/* TÊN */
+.card h3{
+  margin:22px 0 10px;
+  font-size:40px;
+  font-weight:600;
+  color:#065f46;
+}
+
+/* VAI TRÒ */
+.role{
+  font-size:30px;
+  color:#444;
+}
+
+/* FOOTER */
+footer{
+  margin-top:100px;
+  font-size:45px;
+  font-style:italic;
+  opacity:.9;
+}
+/* NÚT QUAY LẠI */
+.back-btn{
+  display:inline-block;
+  margin-bottom:30px;
+  padding:12px 26px;
+  border-radius:30px;
+  background:linear-gradient(135deg,#34d399,#10b981);
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  font-size:60px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+  transition:.3s;
+}
+
+.back-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<button onclick="history.back()" class="back-btn">← Quay lại</button>
+  <h1>TỔ 1</h1>
+  <div class="tagline">"Chúng ta không chỉ là một tổ, chúng ta là thanh xuân của nhau."</div>
+
+  <div class="intro">
+    Tổ 1 là nơi hội tụ của sự đoàn kết, năng động và những trái tim chân thành.
+    Mỗi người là một màu sắc, cùng nhau tạo nên bức tranh thanh xuân đáng nhớ.
+  </div>
+
+  <div class="members">
+
+    <a href="gialinh/gialinh.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/gialinh.jpg">
+      <h3>Huỳnh Nguyễn Gia Linh</h3>
+      <div class="role">Tổ trưởng</div>
+    </a>
+
+    <a href="myhong/myhong.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/H%E1%BB%93ng.jpg">
+      <h3>Nguyễn Mỹ Hồng</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="dieuchi/dieuchi.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/chi.jpg">
+      <h3>Phạm Khoa Diệu Chi</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="minhthanh/minhthanh.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/th%C3%A0nh.jpg">
+      <h3>Từ Minh Thành</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="trannhat/trannhat.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/Nh%E1%BA%A5t.jpg">
+      <h3>Trần Nhất</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="hongy/hongy.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/%C3%BD.jpg">
+      <h3>Nguyễn Hồng Ý</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="xuannhi/xuannhi.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/nhi.jpg">
+      <h3>Nguyễn Ngọc Xuân Nhi</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="thanhngan/thanhngan.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/Ng%C3%A2n.jpg">
+      <h3>Nguyễn Thị Thanh Ngân</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="thuha/thuha.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/H%C3%A0.jpg">
+      <h3>Nguyễn Thị Thu Hà</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+    <a href="thanhnha/thanhnha.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/Nh%C3%A3.jpg">
+      <h3>Phan Thanh Nhã</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+
+    <a href="tienphap/tienphap.html" class="card">
+      <img src="https://698822a8b16d54521736cc07.imgix.net/Ph%C3%A1p.jpg">
+      <h3>Tô Tiến Pháp</h3>
+      <div class="role">Thành viên</div>
+    </a>
+
+  </div>
+
+  <footer>
+    "Cảm ơn vì đã là một phần trong hành trình thanh xuân này 💚"
+  </footer>
+
+</div>
+</body>
+</html>

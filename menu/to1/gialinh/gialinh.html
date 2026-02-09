@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gia Linh | Premium Profile ✨</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --main: #ff758c; --sub: #ff7eb3; --bg: #fffafa; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Quicksand', sans-serif; }
+        body { background: var(--bg); color: #444; overflow-x: hidden; }
+
+        /* NÚT QUAY LẠI SANG TRỌNG */
+        .back-btn {
+            position: fixed; top: 20px; left: 20px; z-index: 1000;
+            background: white; color: var(--main); padding: 12px 25px;
+            border-radius: 50px; text-decoration: none; font-weight: bold;
+            box-shadow: 0 4px 20px rgba(255,117,140,0.2); border: 1.5px solid var(--main);
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(rgba(255,117,140,0.8), rgba(255,117,140,0.8)), 
+                        url('https://i.pinimg.com/originals/a9/d0/96/a9d096ac3005dffd093dec31d1091564.jpg');
+            background-size: cover; background-position: center;
+            height: 300px; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; color: white; text-align: center;
+        }
+
+        /* AVATAR */
+        .avatar-section { display: flex; justify-content: center; margin-top: -80px; margin-bottom: 20px; }
+        .avatar-img { 
+            width: 160px; height: 160px; border-radius: 50%; 
+            border: 6px solid white; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        /* CÁC KHỐI NỘI DUNG (BANNER) */
+        .glass-card {
+            background: white; border-radius: 30px; padding: 35px;
+            margin-bottom: 30px; box-shadow: 0 10px 40px rgba(255,117,140,0.05);
+            border: 1px solid #fff0f3;
+        }
+        .title-pink { color: var(--main); font-size: 1.7rem; margin-bottom: 25px; display: flex; align-items: center; gap: 12px; }
+
+        /* ƯU NHƯỢC ĐIỂM ĐỨNG IM CỰC ĐẸP */
+        .trait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .trait-item {
+            padding: 20px; border-radius: 20px; height: 100%;
+        }
+        .plus { background: #f0fff4; border: 1.5px solid #c6f6d5; }
+        .minus { background: #fff5f5; border: 1.5px solid #fed7d7; }
+        .trait-text { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-weight: 600; }
+
+        /* MÓN ĂN YÊU THÍCH */
+        .food-flex { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .food-box { text-align: center; transition: 0.3s; }
+        .food-box:hover { transform: translateY(-5px); }
+        .food-box img { width: 100%; height: 200px; border-radius: 25px; object-fit: cover; box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+
+        /* SỞ THÍCH XỔ XUỐNG - CÓ ĐẦY ĐỦ NGUYỒN */
+        .hobby-box { border: 1.5px solid #fef0f2; border-radius: 20px; margin-bottom: 15px; overflow: hidden; }
+        .hobby-btn { 
+            padding: 20px 25px; cursor: pointer; display: flex; justify-content: space-between; 
+            align-items: center; font-weight: 700; font-size: 1.1rem; background: #fff;
+        }
+        .hobby-inner { max-height: 0; overflow: hidden; transition: 0.5s ease-in-out; background: #fffcfd; }
+        .hobby-box:focus-within .hobby-inner { max-height: 600px; padding: 25px; border-top: 1.5px solid #fef0f2; }
+        .hobby-box:focus-within .hobby-btn { background: var(--main); color: white; }
+
+        .ytb-link {
+            display: inline-flex; align-items: center; gap: 10px; background: #ff0000;
+            color: white; padding: 12px 28px; border-radius: 50px;
+            text-decoration: none; font-weight: bold; margin-top: 15px; box-shadow: 0 5px 15px rgba(255,0,0,0.2);
+        }
+
+        .footer { text-align: center; padding: 60px; background: white; margin-top: 50px; }
+        .social-link { display: inline-block; margin: 10px; text-decoration: none; color: #444; font-weight: bold; border: 2px solid #eee; padding: 12px 35px; border-radius: 15px; transition: 0.3s; }
+        .social-link:hover { background: var(--main); color: white; border-color: var(--main); }
+
+        @media (max-width: 650px) { .trait-grid, .food-flex { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <a href="javascript:history.back()" class="back-btn"><i class="fas fa-chevron-left"></i> Trang Tổ</a>
+
+    <header class="header">
+        <h1 style="font-size: 2.8rem; letter-spacing: 2px;"> ✨ HUỲNH NGUYỄN GIA LINH ✨ </h1>
+        <p style="font-style: italic; opacity: 0.9;">"Thời khắc Huy Hoàng ai cũng có đừng lấy một khắc làm Vĩnh Cửu"</p>
+</header>
+    <div class="avatar-section">
+        <img src="avatar.jpg" class="avatar-img" onerror="this.src='https://i.pinimg.com/originals/a9/d0/96/a9d096ac3005dffd093dec31d1091564.jpg';">
+    </div>
+
+    <div class="container">
+
+        <div class="glass-card">
+            <h2 class="title-pink"><i class="fas fa-heart"></i> Profile Cá Nhân</h2>
+            <p style="margin-bottom: 10px;"><i class="fas fa-calendar-day" style="color:var(--main); width:25px;"></i> <b>Ngày sinh:</b> 09/04/2008</p>
+            <p style="margin-bottom: 10px;"><i class="fas fa-map-marked-alt" style="color:var(--main); width:25px;"></i> <b>Quê quán:</b> Thôn Trường Định 1, Xã Bình An, Huyện An Khê, Gia Lai</p>
+            <p><i class="fas fa-school" style="color:var(--main); width:25px;"></i> <b>Lớp:</b> 12A3 - Khóa 41 - THPT Tây Sơn</p>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="title-pink"><i class="fas fa-star"></i> Đặc điểm bản thân</h2>
+            <div class="trait-grid">
+                <div class="trait-item plus">
+                    <h4 style="color: #2f855a;"><i class="fas fa-plus-circle"></i> Ưu điểm</h4>
+                    <div class="trait-text"><i class="fas fa-check"></i> Hòa đồng, thân thiện</div>
+                    <div class="trait-text"><i class="fas fa-check"></i> Có trách nhiệm</div>
+                    <div class="trait-text"><i class="fas fa-check"></i> Sáng tạo dồi dào</div>
+                </div>
+                <div class="trait-item minus">
+                    <h4 style="color: #c53030;"><i class="fas fa-minus-circle"></i> Nhược điểm</h4>
+                    <div class="trait-text"><i class="fas fa-times"></i> Hay cầu toàn quá mức</div>
+                    <div class="trait-text"><i class="fas fa-times"></i> Dễ bị tốn thời gian</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="title-pink"><i class="fas fa-utensils"></i> Món ăn yêu thích</h2>
+            <div class="food-flex">
+                <div class="food-box">
+                    <img src="food1.jpg" onerror="this.src='https://i.pinimg.com/564x/f3/d3/18/f3d3183884d9f9446f23696a08602b9f.jpg';">
+                    <p style="margin-top:12px; font-weight:700;">🥟 Bánh chẻo</p>
+                </div>
+                <div class="food-box">
+                    <img src="food2.jpg" onerror="this.src='https://i.pinimg.com/564x/f3/d3/18/f3d3183884d9f9446f23696a08602b9f.jpg';">
+                    <p style="margin-top:12px; font-weight:700;">🍳 Trứng xào cà chua</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="title-pink"><i class="fas fa-rocket"></i> Nghề nghiệp & Mục tiêu</h2>
+            <div style="background: #fffafa; padding: 20px; border-radius: 20px; border-left: 5px solid var(--main);">
+                <p><b>Nghề nghiệp:</b> Truyền thông & Sư phạm (Mình đam mê sự năng động và kết nối của lĩnh vực này).</p>
+                <p style="margin-top:15px;"><b>Mục tiêu:</b> Hoàn thành chương trình lớp 12 với kết quả tốt nhất và nỗ lực theo đuổi đam mê mà mình đã chọn. </p>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="title-pink"><i class="fas fa-icons"></i> Khám phá sở thích ✨</h2>
+            
+            <div class="hobby-box" tabindex="0">
+                <div class="hobby-btn"><span>✈️ Du lịch </span> <i class="fas fa-plus"></i></div>
+                <div class="hobby-inner">
+                    <p>Mình thích cảm giác được ngồi trên máy bay để đi đến những vùng đất mới, khám phá thế giới rộng lớn ngoài kia.</p>
+                    <a href="https://youtu.be/Au6LqK1UH8g?si=QD7nBghT-UjgvVc4/" target="_blank" class="ytb-link"><i class="fab fa-youtube"></i> Nguồn du lịch</a>
+                </div>
+            </div>
+
+            <div class="hobby-box" tabindex="0">
+                <div class="hobby-btn"><span>🎶 Thưởng thức âm nhạc</span> <i class="fas fa-plus"></i></div>
+                <div class="hobby-inner">
+                    <p>Âm nhạc giúp mình thư giãn sau những giờ học căng thẳng trên lớp.</p>
+                    <a href="https://youtu.be/A0I6_aoJYCc" target="_blank" class="ytb-link"><i class="fab fa-youtube"></i> Nguồn âm nhạc</a>
+                </div>
+            </div>
+
+            <div class="hobby-box" tabindex="0">
+                <div class="hobby-btn"><span>🎨 Sáng tạo đồ Handmade</span> <i class="fas fa-plus"></i></div>
+                <div class="hobby-inner">
+                    <p>Mình yêu thích sự tỉ mỉ và cảm giác tự tay làm ra những món quà nhỏ xinh tặng bạn bè.</p>
+                    <a href="https://youtu.be/TR4bZDRiFAM" target="_blank" class="ytb-link"><i class="fab fa-youtube"></i> Nguồn Handmade</a>
+                </div>
+            </div>
+
+            <div class="hobby-box" tabindex="0">
+                <div class="hobby-btn"><span>🍲 Khám phá nấu ăn</span> <i class="fas fa-plus"></i></div>
+                <div class="hobby-inner">
+                    <p>Nấu ăn là cách mình chăm sóc bản thân và những người thân yêu bằng những món ăn ngon.</p>
+                    <a href="https://youtu.be/LzklVE-wSpA" target="_blank" class="ytb-link"><i class="fab fa-youtube"></i> Nguồn nấu ăn</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p style="font-weight: bold; color: var(--main); margin-bottom: 25px;">KẾT NỐI VỚI MÌNH NHÉ!</p>
+        <a href="https://www.facebook.com/profile.php?id=100094002873529" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="https://zalo.me/0932939503" target="_blank" class="social-link"><i class="fas fa-comment"></i> Zalo</a>
+        <p style="margin-top: 40px; font-size: 0.75rem; opacity: 0.5;">© 2026 Huỳnh Nguyễn Gia Linh. Học sinh lớp 12A3 - Trường THPT Tây Sơn
+
+Liên hệ với tôi qua email: huynhnguyengialinh0904@gmail.com | Điện thoại:093.293.9503</p>
+    </footer>
+
+</body>
+</html>

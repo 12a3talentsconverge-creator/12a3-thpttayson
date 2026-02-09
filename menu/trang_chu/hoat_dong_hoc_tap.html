@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thành tích học tập lớp 12A3</title>
+
+<style>
+
+/* NÚT QUAY LẠI */
+.back-btn{
+    position: fixed;      /* luôn nằm cố định trên màn hình */
+    top: 80px;            /* dưới navbar đỏ */
+    left: 20px;
+    background: #b30000;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.2s;
+}
+.back-btn:hover{
+    background: black;
+    transform: translateY(-2px);
+}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f2f5f9;
+}
+
+/* HEADER */
+.header{
+    background:#c40000;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* SECTION */
+.section{
+    padding:25px;
+}
+
+/* GIỚI THIỆU */
+.intro{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+/* THỐNG KÊ */
+.stats{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+}
+
+.stat-bar{
+    margin:15px 0;
+}
+
+.stat-label{
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.bar{
+    height:22px;
+    border-radius:12px;
+    background:#ddd;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    text-align:right;
+    padding-right:8px;
+    color:black;
+    font-size: 20px;
+    line-height:22px;
+}
+
+.xs{background:#2ecc71; width:35%;}
+.gioi{background:#3498db; width:40%;}
+.kha{background:#f39c12; width:20%;}
+.tb{background:#e74c3c; width:5%;}
+
+/* KHEN THƯỞNG */
+.awards{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.award-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+}
+
+.award-grid img{
+    width:100%;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* KHUNG NỘI TUYẾN CỦA WEB LỚP */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container, .main, #content, #homeContent{
+    width: 100%;
+    max-width: 100%;
+}
+
+</style>
+
+<script> //KHÓA THANH LĂN KHUNG NỘI TUYẾN WEB LỚP
+if (window !== window.parent) {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="header">
+    <button class="back-btn" onclick="window.location.href='trang_chu.html'">← Quay lại</button>
+    THÀNH TÍCH HỌC TẬP LỚP 12A3 (2025–2026)
+</div>
+
+<div class="section">
+
+    <div class="intro">
+        <h3>🎓 Giới thiệu</h3>
+        Lớp 12A3 là tập thể có truyền thống học tập nghiêm túc, tinh thần đoàn kết và ý thức vươn lên mạnh mẽ.  
+        Học sinh của lớp luôn đạt thành tích trong các kỳ thi học kỳ, thi học sinh giỏi và các cuộc thi cấp trường, cấp tỉnh.  
+        Tập thể lớp được đánh giá là một trong những lớp có chất lượng học tập tốt.
+    </div>
+
+    <div class="stats">
+        <h3>📊 Thống kê học lực</h3>
+
+        <div class="stat-bar">
+            <div class="stat-label">Xuất sắc</div>
+            <div class="bar"><div class="fill xs" style="width:10%">10%</div></div>
+        </div>
+
+        <div class="stat-bar">
+            <div class="stat-label">Giỏi</div>
+            <div class="bar"><div class="fill gioi" style="width:35%">35%</div></div>
+        </div>
+
+        <div class="stat-bar">
+            <div class="stat-label">Khá</div>
+            <div class="bar"><div class="fill kha" style="width:55%">55%</div></div>
+        </div>
+
+        <div class="stat-bar">
+            <div class="stat-label">Trung bình</div>
+            <div class="bar"><div class="fill tb" style="width:0%">0%</div></div>
+        </div>
+    </div>
+
+    <div class="awards">
+        <h3>🏆 Hình ảnh khen thưởng</h3>
+        <div class="award-grid">
+            <img src="https://698822a8b16d54521736cc07.imgix.net/slide4.jpg" alt="">
+            <img src="https://698822a8b16d54521736cc07.imgix.net/slide5.jpg" alt="">
+            <img src="https://698822a8b16d54521736cc07.imgix.net/khoanh39.jpg" alt="">
+        </div>
+    </div>
+
+</div>
+
+<script>
+// TÍN HIỆU GỬI ĐẾN KHUNG NỘI TUYẾN WEBSITE LỚP
+function sendHeight() {
+  parent.postMessage(
+    document.documentElement.scrollHeight,
+    "*"
+  );
+}
+
+window.onload = sendHeight;
+window.onresize = sendHeight;
+</script>
+
+</body>
+</html>

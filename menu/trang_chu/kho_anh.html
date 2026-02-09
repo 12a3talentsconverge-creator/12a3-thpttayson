@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Kho Ảnh 12A3</title>
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, Tahoma, sans-serif;
+    background:#f2f2f2;
+}
+
+/* HEADER */
+.header{
+    background:#b30000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* NÚT QUAY LẠI */
+.back-btn{
+    display:inline-block;
+    margin:15px;
+    padding:8px 14px;
+    background:#b30000;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+.back-btn:hover{
+    background:#8f0000;
+}
+
+/* ===== GALLERY CHUẨN XỊN ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    grid-auto-rows:200px;
+    gap:18px;
+    padding:20px;
+}
+
+/* ẢNH CHUNG */
+.gallery img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 6px 12px rgba(0,0,0,0.15);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+/* ZOOM HÌNH */
+.zoomable {
+    cursor: zoom-in;
+    transition: transform 0.3s;
+}
+
+.zoomable:hover {
+    transform: scale(1.03);
+}
+
+/* Lớp nền tối */
+#imgViewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Ảnh khi zoom */
+#viewerImg {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 40px black;
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from {transform: scale(0.8); opacity:0;}
+    to {transform: scale(1); opacity:1;}
+}
+
+/* Nút X */
+#closeBtn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+/* KHUNG NỘI TUYẾN CỦA WEB LỚP */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container, .main, #content, #homeContent{
+    width: 100%;
+    max-width: 100%;
+}
+
+</style>
+
+<script> //KHÓA THANH LĂN KHUNG NỘI TUYẾN WEB LỚP
+if (window !== window.parent) {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+</script>
+
+</head>
+<body>
+
+<div class="header">📸 KHO ẢNH LỚP 12A3</div>
+
+<a href="trang_chu.html" class="back-btn">⬅ Quay lại</a>
+<h1 style="color:darkred">Bấm vào ảnh để zoom<h1>
+<div class="gallery">
+
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh1.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh2.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh3.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh4.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh5.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh6.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh7.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh8.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh9.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh10.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh11.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh12.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh13.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh14.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh15.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh16.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh17.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh18.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh19.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh20.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh21.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh22.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh23.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh24.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh25.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh26.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh27.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh28.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh29.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh30.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh31.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh32.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh33.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh34.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh35.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh36.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh37.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh38.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh39.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh40.jpg" class="zoomable">
+<img src="https://698822a8b16d54521736cc07.imgix.net/khoanh41.jpg" class="zoomable">
+
+</div>
+<h1 style="color:darkred">Bấm vào ảnh để zoom<h1>
+<div id="imgViewer">
+    <span id="closeBtn">&times;</span>
+    <img id="viewerImg">
+</div>
+
+<script>
+const images = document.querySelectorAll(".zoomable");
+const viewer = document.getElementById("imgViewer");
+const viewerImg = document.getElementById("viewerImg");
+const closeBtn = document.getElementById("closeBtn");
+
+images.forEach(img => {
+    img.addEventListener("click", () => {
+        viewer.style.display = "flex";
+        viewerImg.src = img.src;
+    });
+});
+
+closeBtn.onclick = () => viewer.style.display = "none";
+
+viewer.onclick = (e) => {
+    if (e.target !== viewerImg) viewer.style.display = "none";
+};
+
+// TÍN HIỆU GỬI ĐẾN KHUNG NỘI TUYẾN WEBSITE LỚP
+function sendHeight() {
+  parent.postMessage(
+    document.documentElement.scrollHeight,
+    "*"
+  );
+}
+
+window.onload = sendHeight;
+window.onresize = sendHeight;
+
+</script>
+
+</body>
+</html>

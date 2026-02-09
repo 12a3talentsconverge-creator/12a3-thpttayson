@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Nhất | 12A3 Tây Sơn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #2ecc71;
+            --dark-green: #27ae60;
+            --bg-light: #f4f7f6;
+            --text-dark: #2c3e50;
+            --accent-gold: #f1c40f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        .header {
+            background: linear-gradient(135deg, #1a2a1a 0%, var(--dark-green) 100%);
+            color: white;
+            padding: 80px 20px 100px;
+            text-align: center;
+            border-bottom-left-radius: 50% 20px;
+            border-bottom-right-radius: 50% 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        .name-title {
+            font-size: 2.5rem;
+            margin: 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            margin: -50px auto 40px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+            border-top: 5px solid var(--primary-green);
+        }
+
+        h2 {
+            color: var(--dark-green);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            font-size: 1.05rem;
+        }
+
+        .info-item i {
+            color: var(--primary-green);
+            width: 35px;
+            font-size: 1.2rem;
+        }
+
+        /* Tags */
+        .tag-container {
+            margin-top: 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e8f5e9;
+            color: var(--dark-green);
+            padding: 8px 18px;
+            border-radius: 50px;
+            margin: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid #c8e6c9;
+        }
+
+        .tag.special {
+            background: var(--primary-green);
+            color: white;
+        }
+
+        /* Goals Section */
+        .goals-card {
+            background: #2c3e50;
+            color: white;
+            border-top-color: var(--accent-gold);
+        }
+
+        .goals-card h2 {
+            color: var(--accent-gold);
+        }
+
+        .goal-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .name-title { font-size: 1.8rem; }
+            .header { padding: 50px 20px 80px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="header">
+        <img src="IMG_1770546817532_1770546835051.jpg" alt="Trần Nhất" class="profile-img">
+        <h1 class="name-title">TRẦN NHẤT</h1>
+        <p><i class="fas fa-university"></i> Học sinh Lớp 12A3 | THPT Tây Sơn</p>
+        <p><i class="fas fa-calendar-alt"></i> Niên khóa 2025 - 2026</p>
+    </section>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2><i class="fas fa-address-card"></i> Thông tin cơ bản</h2>
+            <div class="grid">
+                <div>
+                    <div class="info-item"><i class="fas fa-birthday-cake"></i> 06/10/2008</div>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i> Bình An, Gia Lai</div>
+                    <div class="info-item"><i class="fas fa-home"></i> Quê quán: Gia Lai</div>
+                </div>
+                <div>
+                    <div class="info-item"><i class="fas fa-leaf"></i> Màu yêu thích: <b>Xanh lá</b></div>
+                    <div class="info-item"><i class="fas fa-comments"></i> Sở trường: <b>Giao tiếp</b></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-smile"></i> Tính cách & Phong cách</h2>
+            <div class="tag-container">
+                <span class="tag">Hoà đồng</span>
+                <span class="tag">Vui vẻ</span>
+                <span class="tag">Dễ gần</span>
+                <span class="tag special"><i class="fas fa-briefcase"></i> Định hướng Kinh doanh</span>
+            </div>
+        </div>
+
+        <div class="card goals-card">
+            <h2><i class="fas fa-bullseye"></i> Mục tiêu hành động</h2>
+            <div class="goal-item">
+                <strong><i class="fas fa-graduation-cap"></i> Ngắn hạn:</strong> 
+                Đỗ Đại học 2026 - Bước đệm cho tương lai.
+            </div>
+            <div class="goal-item">
+                <strong><i class="fas fa-heart"></i> Dài hạn:</strong> 
+                Thành công trong kinh doanh và thực hiện ước mơ của bố mẹ.
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-heartbeat"></i> Sở thích cá nhân</h2>
+            <div class="info-item">
+                <i class="fas fa-mountain"></i> 
+                <span><b>Đi chơi:</b> Giải tỏa căng thẳng, tìm kiếm sự thoải mái sau những giờ học.</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-gamepad"></i> 
+                <span><b>Chơi game:</b> Vừa giải stress, vừa tích lũy kinh nghiệm phản xạ.</span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Designed for <b>Trần Nhất</b> - 12A3 Tây Sơn</p>
+    </footer>
+
+</body>
+</html>

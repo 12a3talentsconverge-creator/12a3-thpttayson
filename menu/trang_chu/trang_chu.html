@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang chủ</title>
+<style>
+
+body{margin:0;font-family:Segoe UI,Tahoma;background:#f2f2f2}
+.container{display:flex;margin:1px;gap:15px}
+
+/* MENU TRÁI */
+.leftmenu a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 2px solid red;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    background: white;
+    transition: 0.3s;
+}
+
+.leftmenu a:hover {
+    background: red;
+    color: white;
+}
+
+.content-frame {
+    width: 100%;
+    height: 500px;
+    border: 2px solid red;
+}
+
+/* MAIN */
+.main{flex:1}
+
+/* SLIDER */
+.slider{position:relative}
+.slider img{width:100%;height:500px;object-fit:cover;border:4px solid #b22222}
+
+/* 3 CỘT */
+.row{display:grid;grid-template-columns:2fr 2fr 1fr;gap:10px;margin-top:15px}
+.box{background:#fff;border-top:4px solid #b22222;padding:10px}
+.box h3{margin:0 0 8px;color:#b22222}
+
+/* BANNER THI */
+.exam-banner{
+ margin:20px 0;
+ background:linear-gradient(90deg,#ff0000,#ff9900);
+ color:#fff;text-align:center;padding:15px;font-size:60px;font-weight:bold;
+}
+.badge{
+ display:inline-block;background:#b20000;padding:5px 15px;
+ border-radius:50px;margin-right:10px
+}
+#countdown{font-size:40px;margin-top:8px}
+
+/* MEDIA */
+.media{display:flex;gap:10px;margin-top:15px}
+.media div{flex:1;background:#fff;padding:10px;border-top:4px solid #b22222;text-align:center}
+.media img{width:100%;height:150px;object-fit:cover}
+.media button{margin-top:8px;padding:6px 12px;border:none;background:#b22222;color:#fff;cursor:pointer}
+
+/* CONTENT AREA */
+.content-area{
+  display:grid;
+  grid-template-columns:2fr 2fr 1fr;
+  gap:15px;
+  margin-top:15px;
+}
+
+.section-title{
+  background:#b22222;
+  color:white;
+  padding:6px 10px;
+  font-size:18px;
+  margin:0 0 8px;
+}
+
+.news-list, .link-list{
+  list-style:none;
+  padding-left:10px;
+}
+
+.news-list li{
+  padding:6px 0;
+  border-bottom:1px dashed #ccc;
+}
+
+.link-list li{
+  padding:8px 0;
+  display:flex;
+  align-items:center;
+  font-weight:bold;
+}
+
+.icon{
+  background:#b22222;
+  color:white;
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-right:8px;
+  font-size:14px;
+}
+
+/* HOME CONTENT */
+#homeContent{
+    display: flex;
+    flex-direction: column;   /* topWidgets 1 hàng, dưới là phần khác */
+    width: 100%;
+}
+
+.news-box{
+    flex: 2;
+}
+
+.weather-box,
+.links-box{
+    flex: 1;
+}
+
+/* TOP WIDGETS */
+#topWidgets{
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    width: 100%;
+}
+
+.middle-box{ flex: 2.2; }
+.weather-box{ flex: 1; }
+.link-box{ flex: 1; }
+
+.middle-box,
+.weather-box,
+.link-box{
+    min-width: 0;
+}
+
+#topWidgets > div{
+    border: 2px solid red;
+    background: white;
+    padding: 10px;
+}
+
+/* TIN TỨC */
+.middle-box {
+    width: 100%;
+    border: 2px solid #c40000;
+    background: #fff;
+    margin-top: 15px;
+}
+
+.box-title {
+    background: #c40000;
+    color: white;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.feed-frame {
+    height: 400px;        /* chiều cao khung */
+    overflow: hidden;     /* che phần thừa */
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* THỜI TIẾT */
+/* ===== KHUNG CHUNG ===== */
+.weather-box{
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+  font-family:'Segoe UI',sans-serif;
+  color:white;
+}
+
+/* ===== ẢNH NỀN CỐ ĐỊNH ===== */
+.weather-box{
+  background-image:url("https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80") !important;
+  background-size:cover !important;
+  background-position:center !important;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+.weather-box .box-title{
+  background:linear-gradient(90deg,#d10000,#ff3c00);
+  padding:10px;
+  text-align:center;
+  font-weight:bold;
+  letter-spacing:1px;
+  font-size:25px;
+}
+
+/* ===== KHUNG CHỨA NỘI DUNG ===== */
+#weather{
+  padding:14px;
+  background:rgba(0,0,0,0.35);
+  backdrop-filter:blur(4px);
+}
+
+            /* hàng trên cùng: icon + trạng thái */
+.weather-main{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:23px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.weather-icon{
+  font-size:34px;
+}
+
+               /* các dòng thông tin nhỏ */
+.weather-info{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:20px;
+  margin-bottom:6px;
+  background:rgba(255,255,255,0.12);
+  padding:6px 10px;
+  border-radius:8px;
+}
+
+                   /* icon nhỏ */
+.weather-info i{
+  width:18px;
+  text-align:center;
+}
+
+/* LIÊN KẾT */
+.link-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    background: #f5f5f5;
+    border-left: 5px solid #c40000;
+    padding: 10px;
+    font-weight: bold;
+    color: #000;
+    transition: 0.3s;
+}
+
+.link-btn:hover {
+    background: #c40000;
+    color: #fff;
+    transform: translateX(5px);
+}
+
+.link-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #c40000;
+}
+
+/* IFRAME LEFT MENU */
+#viewerBox{
+  display:none;
+  width:100%;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.12);
+  margin:20px 0;
+  overflow:hidden;
+  animation: fadeDown .35s ease;
+}
+
+.iframe-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(90deg,#b40000,#ff4d00);
+  color:white;
+  padding:12px 18px;
+  font-weight:bold;
+  font-size:18px;
+}
+
+.close-btn{
+  background:white;
+  color:#c40000;
+  border:none;
+  padding:6px 14px;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:5px;
+  transition:0.2s;
+}
+.close-btn:hover{
+  background:black;
+  color:white;
+  transform:scale(1.05);
+}
+
+.content-frame{
+  width:100%;
+  height:720px;
+  border:none;
+  display:block;
+  background:white;
+}
+
+.hidden{
+  display:none;
+}
+
+/* KHUNG NỘI TUYẾN CỦA WEB LỚP */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container, .main, #content, #homeContent{
+    width: 100%;
+    max-width: 100%;
+}
+
+/* HEADER KHUNG NỘI TUYẾN LEFT MENU */
+.iframe-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f5f5f5;
+    padding:8px 12px;
+    border:2px solid red;
+    border-bottom:none;
+    font-weight:bold;
+}
+.close-btn{
+    background:black;
+    color:white;
+    border:none;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+</style>
+
+<script> //KHÓA THANH LĂN KHUNG NỘI TUYẾN WEB LỚP
+if (window !== window.parent) {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+</script>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="leftmenu">
+  <a href="hoat_dong_hoc_tap.html" onclick="openFrame('hoat_dong_hoc_tap.html','Hoạt động học tập')">Hoạt động học tập</a>
+  <a href="hoat_dong_ngoai_khoa.html" onclick="openFrame('hoat_dong_ngoai_khoa.html','Hoạt động ngoại khóa')">Hoạt động ngoại khóa</a>
+  <a href="tai_lieu_hoc_tap.html" onclick="openFrame('tai_lieu.html','Tài liệu học tập')">Tài liệu học tập</a>
+  <a href="thoi_khoa_bieu.html" onclick="openFrame('thoi_khoa_bieu.html','Thời khóa biểu')">Thời khóa biểu</a>
+</div>
+
+<div class="main">
+
+<!-- SLIDER HOẠT ĐỘNG -->
+<div class="slider">
+<img id="slide">
+</div>
+
+<!-- ===== HOME CONTENT ===== -->
+<div id="homeContent">
+
+  <div id="topWidgets">
+    <!-- TIN TỨC -->
+    <div class="middle-box">
+        <div class="box-title">TIN TỨC & THÔNG BÁO</div>
+
+        <div class="feed-frame">
+            <script type="text/javascript"
+                src="https://feed.mikle.com/js/fw-loader.js"
+                preloader-text="Loading"
+                data-fw-param="177050/">
+            </script>
+        </div>
+    </div>
+
+
+    <!-- THỜI TIẾT -->
+<div class="weather-box" id="weatherBox">
+    <div class="box-title">THỜI TIẾT GIA LAI</div>
+    <div id="weather">Đang tải thời tiết...</div>
+</div>
+
+    <!-- LIÊN KẾT -->
+    <div class="links-box">
+        <div class="box-title">LIÊN KẾT</div>
+
+        <div class="link-buttons">
+
+            <a href="https://www.facebook.com/profile.php?id=61557358242133" class="link-btn" target="_blank">
+                <img src="https://698822a8b16d54521736cc07.imgix.net/fanpage%20l%E1%BB%9Bp.jpg" class="link-icon">
+                Fanpage 12A3 Talents converge
+            </a>
+
+            <a href="https://www.tiktok.com/@withluva3" class="link-btn" target="_blank">
+                <img src="https://698822a8b16d54521736cc07.imgix.net/tiktok.avif" class="link-icon">
+                A3-K41-TS
+            </a>
+
+            <a href="https://thpttayson.gialai.edu.vn/" class="link-btn" target="_blank">
+                <img src="https://698822a8b16d54521736cc07.imgix.net/logo-removebg-preview.png" class="link-icon">
+                Website trường THPT Tây Sơn
+            </a>
+
+            <a href="https://www.facebook.com/doantruongthpttayson" class="link-btn" target="_blank">
+                <img src="https://698822a8b16d54521736cc07.imgix.net/fanpage%20%C4%91o%C3%A0n%20tr%C6%B0%E1%BB%9Dng.jpg" class="link-icon">
+                Fanpage Đoàn trường THPT Tây Sơn
+            </a>
+
+        </div>
+    </div> 
+  </div>
+
+</div>
+<!-- ===== END HOME CONTENT & START LEFT MENU IFRAME ===== -->
+<div id="viewerBox">
+  <div class="iframe-head">
+    <span id="viewerTitle">📄 Nội dung đang xem</span>
+    <button onclick="closeFrame()" class="close-btn">X Đóng</button>
+  </div>
+
+  <iframe id="contentFrame" class="content-frame"></iframe>
+</div>
+<!-- ===== END LEFT MENU IFRAME ===== -->
+
+<!-- BANNER THI -->
+<div class="exam-banner">
+<span class="badge">TIẾN LÊN</span>
+KÌ THI THPT QUỐC GIA 2026
+<div id="countdown"></div>
+</div>
+
+<!-- KHO ẢNH VIDEO -->
+<div class="media">
+<div>
+<h3>KHO ẢNH</h3>
+<img id="gallery" src="https://698822a8b16d54521736cc07.imgix.net/khoanh2.jpg" style="height:500px">
+<a href="kho_anh.html"><button>Vào kho ảnh</button></a>
+</div>
+<div>
+<h3>KHO VIDEO</h3>
+<video height="500px" autoplay loop muted controls>
+    <source src="https://698822a8b16d54521736cc07.imgix.net/happyboysday.mp4" type="video/mp4">
+    Trình duyệt của bạn không hỗ trợ thẻ video.
+</video>
+<a href="kho_video.html"><button>Vào kho video</button></a>
+</div>
+</div>
+
+</div>
+</div>
+<br>
+<br>
+ 
+<script> //JavaScript//
+
+// SLIDER HOẠT ĐỘNG
+let imgs = [
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide1.jpg", pos:"center 65%"},
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide2.jpg", pos:"center 10%"},
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide3.jpg", pos:"center 20%"},
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide4.jpg", pos:"center 95%"},
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide5.jpg", pos:"center 45%"},
+  {src:"https://698822a8b16d54521736cc07.imgix.net/slide6.jpg", pos:"center 40%"}
+];
+
+let i = 0;
+let slide = document.getElementById("slide");
+
+            // Ảnh đầu tiên
+slide.src = imgs[0].src;
+slide.style.objectPosition = imgs[0].pos;
+
+            // preload cho mượt
+imgs.forEach(img=>{
+  let preload = new Image();
+  preload.src = img.src;
+});
+
+           // chạy slider
+setInterval(()=>{
+  i = (i+1) % imgs.length;
+  slide.src = imgs[i].src;
+  slide.style.objectPosition = imgs[i].pos;
+},3000);
+
+// LEFT MENU & NỘI DUNG CHÍNH
+function openFrame(url) {
+  const frame = document.getElementById("contentFrame");
+
+  frame.src = url; // mở link
+  frame.style.display = "block";
+
+  document.getElementById("viewerBox").style.display = "block";
+
+             // 🔥 CHỈ ẨN PHẦN TRÊN
+  document.getElementById("topWidgets").style.display = "none";
+}
+
+function closeFrame() {
+  const frame = document.getElementById("contentFrame");
+
+  frame.src = "";
+  frame.style.display = "none";
+
+  document.getElementById("viewerBox").style.display = "none";
+
+               // 🔥 HIỆN LẠI PHẦN TRÊN
+  document.getElementById("topWidgets").style.display = "flex";
+}
+
+//KHUNG NỘI TUYẾN CỦA LEFT MENU
+function openFrame(page, title){
+  document.getElementById("homeContent").classList.add("hidden");
+  document.getElementById("viewerBox").style.display="block";
+
+  document.getElementById("contentFrame").src = page;
+  document.getElementById("viewerTitle").innerText = title;
+
+  document.getElementById("viewerBox")
+    .scrollIntoView({behavior:"smooth"});
+}
+
+function closeFrame(){
+  document.getElementById("viewerBox").style.display="none";
+  document.getElementById("homeContent").classList.remove("hidden");
+  document.getElementById("contentFrame").src="";
+}
+
+// THỜI TIẾT
+function setWeatherBackground(code, is_day){
+    const box = document.getElementById("weatherBox");
+
+    box.className = "weather-box"; // reset
+
+    if(!is_day){ box.classList.add("weather-night"); return; }
+
+    if(code === 0) box.classList.add("weather-clear");
+    else if([1,2,3].includes(code)) box.classList.add("weather-clouds");
+    else if([61,63,65,80,81,82].includes(code)) box.classList.add("weather-rain");
+    else if([95,96,99].includes(code)) box.classList.add("weather-storm");
+    else if([45,48].includes(code)) box.classList.add("weather-mist");
+    else box.classList.add("weather-clear");
+}
+
+async function loadWeather(){
+try{
+    const lat = 13.807;
+    const lon = 108.1094;
+
+    const res = await fetch(
+      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`
+    );
+
+    const data = await res.json();
+    const w = data.current_weather;
+
+    setWeatherBackground(w.weathercode, w.is_day);
+
+    const statusMap={
+      0:{icon:"☀️",text:"Trời quang"},
+      1:{icon:"🌤️",text:"Nắng nhẹ"},
+      2:{icon:"⛅",text:"Có mây"},
+      3:{icon:"☁️",text:"Nhiều mây"},
+      61:{icon:"🌧️",text:"Mưa"},
+      63:{icon:"🌧️",text:"Mưa vừa"},
+      65:{icon:"⛈️",text:"Mưa to"},
+      95:{icon:"⛈️",text:"Dông"}
+    };
+
+    const status = statusMap[w.weathercode] || {icon:"❔",text:"Không rõ"};
+
+    document.getElementById("weather").innerHTML = `
+        <div class="weather-main">
+            <div class="weather-icon">${status.icon}</div>
+            <div>${status.text}</div>
+        </div>
+        <div class="weather-info">🌡 Nhiệt độ: <b>${w.temperature}°C</b></div>
+        <div class="weather-info">💨 Gió: ${w.windspeed} km/h</div>
+        <div class="weather-info">🕒 ${w.time}</div>
+    `;
+}catch(e){
+    document.getElementById("weather").innerHTML="Không tải được thời tiết";
+}
+}
+loadWeather();
+
+// GALLERY ẢNH
+let gimgs=[
+"https://698822a8b16d54521736cc07.imgix.net/khoanh2.jpg",
+"https://698822a8b16d54521736cc07.imgix.net/khoanh1.jpg",
+"https://698822a8b16d54521736cc07.imgix.net/khoanh4.jpg"
+];
+let gi=0;
+setInterval(()=>{gi=(gi+1)%gimgs.length;document.getElementById("gallery").src=gimgs[gi];},2500);
+
+// TIN TỨC & THÔNG BÁO
+
+
+// COUNTDOWN
+let target = new Date("June 11, 2026 00:00:00").getTime();
+
+setInterval(() => {
+  let now = new Date().getTime();
+  let diff = target - now;
+
+  let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  let hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  let minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  let seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+    days + " ngày · " +
+    hours + " giờ · " +
+    minutes + " phút · " +
+    seconds + " giây";
+}, 1000);
+
+// TÍN HIỆU GỬI ĐẾN KHUNG NỘI TUYẾN WEBSITE LỚP
+function sendHeight() {
+  parent.postMessage(
+    document.documentElement.scrollHeight,
+    "*"
+  );
+}
+
+window.onload = sendHeight;
+window.onresize = sendHeight;
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thời Khóa Biểu - 12A3</title>
+<style>
+/* NÚT QUAY LẠI */
+.back-btn{
+    position: fixed;      /* luôn nằm cố định trên màn hình */
+    top: 80px;            /* dưới navbar đỏ */
+    left: 20px;
+    background: #b30000;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.2s;
+}
+.back-btn:hover{
+    background: black;
+    transform: translateY(-2px);
+}
+
+body{font-family:Arial;background:#f1f3f5;margin:0;padding:20px}
+table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+th,td{border:1px solid #ddd;padding:10px;text-align:center}
+th{background:#0d6efd;color:#fff}
+tr:nth-child(even){background:#f8f9fa}
+
+/* KHUNG NỘI TUYẾN CỦA WEB LỚP */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container, .main, #content, #homeContent{
+    width: 100%;
+    max-width: 100%;
+}
+
+</style>
+
+<script> //KHÓA THANH LĂN KHUNG NỘI TUYẾN WEB LỚP
+if (window !== window.parent) {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+</script>
+
+</head>
+<body>
+    <button class="back-btn" onclick="window.location.href='trang_chu.html'">← Quay lại</button><br><br><br><br>
+<h2>🗓️ Thời Khóa Biểu Lớp 12A3</h2>
+
+<table>
+<tr>
+<th></th><th>Thứ 2</th><th>Thứ 3</th><th>Thứ 4</th><th>Thứ 5</th><th>Thứ 6</th><th>Thứ 7</th>
+</tr>
+<tr><td>1</td><td>TN_SHDC</td><td>GDQP</td><td>Toán</td><td>TN_SHL</td><td>Văn</td><td>Lí</td></tr>
+<tr><td>2</td><td>Hóa</td><td>Tiếng Anh</td><td>Toán</td><td>CĐ Hóa</td><td>Sử</td><td>GDTC</td></tr>
+<tr><td>3</td><td>Toán</td><td>Tin</td><td>Tin</td><td>TNHN_GDCĐ</td><td>Lí</td><td>Sinh</td></tr>
+<tr><td>4</td><td>Văn</td><td>Sinh</td><td>GDTC</td><td>CĐ Lí</td><td>Tiếng Anh</td><td></td></tr>
+<tr><td>5</td><td>Tiếng Anh</td><td>Hóa</td><td>Văn</td><td>GDQP</td><td>CĐ Sinh</td><td></td></tr>
+</table>
+
+<script>
+// TÍN HIỆU GỬI ĐẾN KHUNG NỘI TUYẾN WEBSITE LỚP
+function sendHeight() {
+  parent.postMessage(
+    document.documentElement.scrollHeight,
+    "*"
+  );
+}
+
+window.onload = sendHeight;
+window.onresize = sendHeight;
+</script>
+
+</body>
+</html>

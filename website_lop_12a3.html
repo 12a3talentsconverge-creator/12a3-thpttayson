@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>LỚP 12A3 - TRƯỜNG THPT TÂY SƠN</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+
+/* ===== HEADER ẢNH ===== */
+.hero{
+  position:relative;
+  height:500px;
+  background:url("https://698822a8b16d54521736cc07.imgix.net/anh_nen_lop_A3_k41.jpg") center 70% /cover no-repeat;
+  overflow:hidden;
+}
+
+.hero::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25); /* làm tối nhẹ để chữ nổi */
+  z-index: 1;
+}
+
+/* ánh sáng quét */
+.hero::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-60%;
+  width:50%;
+  height:100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);
+  transform:skewX(-20deg);
+  animation:shine 6s infinite;
+}
+@keyframes shine{100%{left:120%}}
+
+.hero-content{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  z-index:2;
+  text-align:center;
+}
+
+/* ===== LOGO + TITLE ===== */
+.title-row{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  width:70px;
+}
+
+.hero h1{
+  font-size:60px;
+  letter-spacing:2px;
+  text-shadow:0 0 8px #fff, 0 0 15px #00eaff;
+  white-space:nowrap;
+}
+
+.hero h2{
+  margin-top:8px;
+  font-size:40px;
+  color:#ffd700;
+  text-shadow:0 0 5px #ffd700;
+}
+
+/* đồng hồ */
+#clock{
+  position:absolute;
+  top:15px;
+  right:20px;
+  background:rgba(0,0,0,.5);
+  padding:8px 15px;
+  border-radius:8px;
+  color: white;
+  font-weight:bold;
+  z-index:3;
+}
+
+/* ===== MENU ===== */
+                  /* ===== NAVBAR TỔNG ===== */
+.navbar{
+    background:#b30000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 30px;
+    flex-wrap:nowrap; 
+    gap:14px;   /* 👈 khoảng cách giữa các nút */
+}
+
+.navbar a{
+  text-decoration:none;
+  border:2px solid white;
+  color:white;
+  padding:8px 16px;
+  font-weight:600;
+  border-radius:6px;
+  white-space:nowrap; /* không bể chữ */
+  transition:0.3s;
+}
+
+.navbar a:hover{
+  background:white;
+  color:#b30000;
+}
+
+/* ===== NÚT MENU PHÁT SÁNG KHI ĐƯỢC KÍCH HOẠT ===== */
+.navbar a.active {
+  background: white;
+  color: #b30000;
+  box-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
+
+/* ===== KHUNG NỘI TUYẾN ===== */
+.content-frame {
+  width: 100%;
+  border: none;
+  display: block;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: linear-gradient(90deg, #8b0000, #b22222);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  margin-top: 40px;
+  border-top: 4px solid #ffd700;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+}
+
+.footer-content h2 {
+  margin: 0 0 10px;
+  font-size: 40px;
+  letter-spacing: 1px;
+}
+
+.footer-content p {
+  margin: 10px 0;
+  font-size: 25px;
+}
+
+.footer-content a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}
+
+/* ===== HẾT ===== */
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div id="clock"></div>
+
+  <div class="hero-content">
+    <div class="title-row">
+      <img class="logo" src="https://698822a8b16d54521736cc07.imgix.net/logo-removebg-preview.png">
+      <h1 id="typeText"></h1>
+    </div>
+    <h2>LỚP 12A3 (2025-2026)</h2>
+  </div>
+</div>
+
+<div class="navbar">
+
+<!-- CỤM MENU -->
+  <div class="navbar a">
+    <a href="menu/trang_chu/trang_chu.html" target="noidung">Trang chủ</a>
+    <a href="menu/trang_chu/gvcn.html" target="noidung">GVCN</a>
+    <a href="menu/trang_chu/canbolop.html" target="noidung">Cán bộ lớp</a>
+    <a href="menu/to1/webTo1.html"> Tổ 1</a>
+    <a href="menu/to2/to2.html"> Tổ 2</a>
+    <a href="https://trangwebcuato3xinhiu.netlify.app/"> Tổ 3</a>
+    <a href="menu/to4/To4.html"> Tổ 4</a>
+  </div>
+</div>
+
+<iframe 
+  name="noidung" 
+  id="mainFrame" 
+  class="content-frame"
+  src="menu/trang_chu/trang_chu.html">
+</iframe>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <h2>LỚP 12A3 (2025-2026) - TRƯỜNG THPT TÂY SƠN</h2>
+    <p>Địa chỉ: Thôn Mỹ An, Xã Bình An, Tỉnh Gia Lai</p>
+    <p>Email: <a href="mailto:12a3.talents.converge@gmail.com">12a3.talents.converge@gmail.com</a>
+    <br>Fanpage: <a href="https://www.facebook.com/profile.php?id=61557358242133">12A3-Talents converge</a>
+    </p>
+  </div>
+</footer>
+
+<script> //JAVA SCRIPT
+/* đồng hồ */
+function updateClock(){
+  const now=new Date();
+  document.getElementById("clock").innerHTML=
+    now.toLocaleDateString("vi-VN")+" | "+now.toLocaleTimeString("vi-VN");
+}
+setInterval(updateClock,1000);updateClock();
+
+/* hiệu ứng gõ chữ */
+const text="TRƯỜNG THPT TÂY SƠN";
+let i=0;
+function typeEffect(){
+  if(i<text.length){
+    document.getElementById("typeText").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(typeEffect,80);
+  }
+}
+typeEffect();
+
+/* khung nội tuyến */
+const iframe = document.getElementById("mainFrame");
+
+function resizeIframe() {
+  iframe.style.height =
+    iframe.contentWindow.document.documentElement.scrollHeight + "px";
+}
+
+iframe.addEventListener("load", resizeIframe);
+
+window.addEventListener("message", (e) => {
+  iframe.style.height = e.data + "px";
+});
+
+</script>
+
+</body>
+</html>

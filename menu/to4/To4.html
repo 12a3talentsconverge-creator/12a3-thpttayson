@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang web của Tổ</title>
+
+<style>
+/* ===== CHUNG ===== */
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+section{
+  padding: 30px;
+}
+
+/* ===== PSEUDO-CLASS CHO H1 ===== */
+h1:hover{
+  color: #ffd700;          /* chữ đổi màu */
+  letter-spacing: 2px;     /* giãn chữ */
+  transition: 0.3s;
+}
+
+/* ===== PSEUDO-CLASS CHO H2 ===== */
+h2:hover{
+   color: #F25C05;          /* chữ đổi màu */
+  letter-spacing: 2px;     /* giãn chữ */
+  transition: 0.3s;
+}
+h3:hover{
+   color: #FFC0CB;          /* chữ đổi màu */
+  letter-spacing: 2px;     /* giãn chữ */
+  transition: 0.3s;
+}
+/* ===== ĐẦU TRANG ===== */
+header{
+  background:#4aa3df ;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header:hover{
+  background: #2f8acb; /* pseudo-class */
+}
+
+header h1{
+  margin-bottom: 10px;
+}
+
+header p{
+  font-style: italic;
+}
+
+/* ===== NỘI DUNG CHÍNH ===== */
+main{
+  background: #ffe08a;
+}
+
+main:hover{
+  background: #ffd45c; /* pseudo-class */
+}
+
+main h2{
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* KHUNG THÀNH VIÊN */
+.danhsach{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.thanhvien{
+  background: white;
+  border: 2px solid #f1b400;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.thanhvien:hover{
+  transform: scale(1.05);
+  border-color: #ff9900; /* pseudo-class */
+}
+
+.thanhvien img{
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.thanhvien a{
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.thanhvien a:hover{
+  color: #ff6600; /* pseudo-class */
+}
+
+/* ===== CUỐI TRANG ===== */
+footer{
+  background: #f28bbf;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer:hover{
+  background: #e46aa8; /* pseudo-class */
+}
+.white-divider{
+  width: 100%;
+  height: 30px;        /* độ dày dải trắng */
+  background: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== ĐẦU TRANG ===== -->
+<header>
+  <h1>🌟 Chào mừng đến với trang web của Tổ 4-12A3🌟</h1>
+  <p>“Đoàn kết – Trách nhiệm – Cùng nhau tiến bộ”</p>
+</header>
+
+<!-- ===== NỘI DUNG CHÍNH ===== -->
+<main>
+  <h2>👥 Thành viên trong tổ</h2>
+
+  <div class="danhsach">
+
+    <!-- THÀNH VIÊN 1 -->
+    <div class="thanhvien">
+        <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA PHAN KIM NGÂN -->
+        <a href="https://sensational-tarsier-3bdb58.netlify.app/ " target="_blank"><img src="https://i.ibb.co/1Y33nxCQ/IMG-0015.jpg" ><p>Phan Kim Ngân</p></a>
+    </div>
+
+    <!-- THÀNH VIÊN 2 -->
+    <div class="thanhvien">
+        <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA NGUYỄN THỊ ÁI NHƯ -->
+        <a href="https://inspiring-marshmallow-63a5be.netlify.app/" target="_blank"><img src="https://i.ibb.co/x8YzYHHC/quality-restoration-20260202213655223.jpg" ><p>Nguyễn Thị Ái Như</p></a>
+    </div>
+
+    <div class="thanhvien">
+       <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA NGUYỄN TRÀ MY -->
+       <a href=" https://lucky-brigadeiros-69f108.netlify.app/ "_blank"><img src="https://i.ibb.co/Jj9Mq2n9/IMG-5876.jpg" ><p>Nguyễn Trà My</p></a>
+    </div>
+
+    <div class="thanhvien">
+         <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA PHAN HIẾU THẢO TIÊN -->
+         <a href="https://glittery-croquembouche-e2044e.netlify.app/ " target="_blank"><img src="https://i.ibb.co/BHRfq7D6/AA876-D21-9614-4-E54-A5-B2-0429-A52-E36-A4.jpg"><p>Phan Hiếu Thảo Tiên</p></a>
+    </div>
+
+    <div class="thanhvien">
+      <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA THÁI THANH NHÀN -->
+      <a href="https://polite-youtiao-df6dc9.netlify.app/" target="_blank"><img src="https://i.ibb.co/RGDmhHKc/IMG-5877.jpg"><p>Thái Thanh Nhàn</p></a>
+    </div>
+
+    <div class="thanhvien">
+      <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA PHAN TỪ NHƯ Ý -->
+      <a href="https://tranquil-semifreddo-7ae3c9.netlify.app/" target="_blank"><img src="https://i.ibb.co/GQSjY7P7/IMG-5879.jpg" ><p>Phan Từ Như Ý</p></a>
+    </div>
+
+    <div class="thanhvien">
+      <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA HUỲNH THỊ KIM TRÚC -->
+      <a href="https://clinquant-vacherin-e59c47.netlify.app/" target="_blank"><img src="https://i.ibb.co/35NRfDgJ/IMG-5880.jpg" ><p>Huỳnh Thị Kim Trúc</p></a>
+    </div>
+
+    <div class="thanhvien">
+       <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA NGUYỄN TỐ TRÀ QUY -->
+       <a href="https://zingy-frangipane-c4c257.netlify.app/" target="_blank"><img src="https://i.ibb.co/JwcwZ6XH/IMG-5884.jpg"><p>Nguyễn Tố Trà Quy</p></a>
+    </div>
+
+    <div class="thanhvien">
+       <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA LÊ GIA VĨ -->
+       <a href="https://animated-toffee-6b5191.netlify.app/" target="_blank"><img src="https://i.ibb.co/rf7qRbzz/IMG-5881.jpg" ><p>Lê Gia Vĩ</p></a>
+       </div>
+
+    <div class="thanhvien">
+     <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA PHAN THẾ HÙNG -->
+     <a href="https://stalwart-belekoy-f24433.netlify.app/" target="_blank"><img src="https://i.ibb.co/nMHrPRjt/att-Ge-V8-Mcd7nwv-Er-EUEI0c-JH0-Td-Rpm-HDOXUo-Wr1o-WPQK8g.jpg"><p>Phan Thế Hùng</p></a>
+    </div>
+
+    <div class="thanhvien">
+      <!-- THAY # BẰNG LINK TRANG CÁ NHÂN THẬT CỦA PHẠM MINH QUÂN -->
+      <a href="https://beautiful-daffodil-41bffc.netlify.app/ " target="_blank"><img src="https://i.ibb.co/Gf1gkMyv/IMG-5882.jpg" > <p>Phạm Minh Quân</p></a>
+    </div>
+
+  </div>
+</main>
+
+<!-- ===== CUỐI TRANG ===== -->
+<div class="white-divider"></div>
+<footer>
+  <h3>Cảm ơn cô và các bạn đã ghé thăm trang web của tổ 💖</h3>
+</footer>
+</body>
+</html>

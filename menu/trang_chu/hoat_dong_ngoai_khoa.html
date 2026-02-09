@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hoạt Động Ngoại Khóa - 12A3</title>
+
+<style>
+
+/* NÚT QUAY LẠI */
+.back-btn{
+    position: fixed;      /* luôn nằm cố định trên màn hình */
+    top: 80px;            /* dưới navbar đỏ */
+    left: 20px;
+    background: #b30000;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.2s;
+}
+.back-btn:hover{
+    background: black;
+    transform: translateY(-2px);
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f6fc;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+.section{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+}
+
+.activity-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#e9f2ff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 8px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px;
+    color:#0d6efd;
+}
+
+.card p{
+    margin:0 10px 15px;
+    font-size:14px;
+}
+
+/* KHUNG NỘI TUYẾN CỦA WEB LỚP */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.container, .main, #content, #homeContent{
+    width: 100%;
+    max-width: 100%;
+}
+
+</style>
+
+<script> //KHÓA THANH LĂN KHUNG NỘI TUYẾN WEB LỚP
+if (window !== window.parent) {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>🌟 Hoạt Động Ngoại Khóa Lớp 12A3</h1>
+    <button class="back-btn" onclick="window.location.href='trang_chu.html'">← Quay lại</button>
+<div class="section">
+<p>Lớp 12A3 không chỉ học tốt mà còn năng động trong các hoạt động trải nghiệm, thể thao và xã hội để phát triển toàn diện kỹ năng và tinh thần tập thể.</p>
+</div>
+
+<div class="activity-grid">
+
+<div class="card">
+<img src="https://698822a8b16d54521736cc07.imgix.net/phudong.jpg" alt="">
+<h3>⚽ Hội khỏe Phù Đổng</h3>
+<p>Học sinh tham gia thi đấu thể thao, rèn luyện sức khỏe và tinh thần đồng đội.</p>
+</div>
+
+<div class="card">
+<img src="https://698822a8b16d54521736cc07.imgix.net/vannghe.jpg" alt="">
+<h3>🎭 Văn nghệ 20/11</h3>
+<p>Các tiết mục hát múa, kịch mang lại không khí sôi động và gắn kết lớp.</p>
+</div>
+
+<div class="card">
+<img src="https://698822a8b16d54521736cc07.imgix.net/hdtinhnguyen.jpg" alt="">
+<h3>🌱 Hoạt động tình nguyện</h3>
+<p>Tham gia hỗ trợ cộng đồng, xây dựng tinh thần trách nhiệm xã hội.</p>
+</div>
+
+<div class="card">
+<img src="https://698822a8b16d54521736cc07.imgix.net/hdtn.jpg" alt="">
+<h3>🏕️ Dã ngoại trải nghiệm</h3>
+<p>Chuyến đi thực tế giúp học sinh thư giãn và học hỏi ngoài lớp học.</p>
+</div>
+
+</div>
+
+<script>
+// TÍN HIỆU GỬI ĐẾN KHUNG NỘI TUYẾN WEBSITE LỚP
+function sendHeight() {
+  parent.postMessage(
+    document.documentElement.scrollHeight,
+    "*"
+  );
+}
+
+window.onload = sendHeight;
+window.onresize = sendHeight;
+</script>
+
+</body>
+</html>
